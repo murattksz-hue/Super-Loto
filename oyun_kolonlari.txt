@@ -1,38 +1,37 @@
-Gezegen saatleri — 2026-12-17 Perşembe, Ankara (gün yöneticisi: Jüpiter)
-  Gün doğumu 08:04, gün batımı 17:24. Gündüz saati 47 dk, gece saati 73 dk.
+Gezegen saatleri — 2026-12-20 Pazar, Ankara (gün yöneticisi: Güneş)
+  Gün doğumu 08:05, gün batımı 17:26. Gündüz saati 47 dk, gece saati 73 dk.
 
   Kupon için şanslı saatler (satış 21:00'de kapanır):
-    ★★ 08:04–08:50  Jüpiter (büyük talih)
-    ★  10:24–11:11  Venüs (küçük talih)
-    ★★ 13:31–14:17  Jüpiter (büyük talih)
-    ★  15:51–16:38  Venüs (küçük talih)
-    ★★ 19:51–21:00  Jüpiter (büyük talih) (satış kapanışına kadar)
+    ★  08:52–09:39  Venüs (küçük talih)
+    ★★ 11:59–12:45  Jüpiter (büyük talih)
+    ★  14:19–15:06  Venüs (küçük talih)
+    ★★ 17:26–18:39  Jüpiter (büyük talih)
 
   Bütün saatler:
-    Gündüz  1. 08:04–08:50  Jüpiter ★★
-    Gündüz  2. 08:50–09:37  Mars
-    Gündüz  3. 09:37–10:24  Güneş
-    Gündüz  4. 10:24–11:11  Venüs ★
-    Gündüz  5. 11:11–11:57  Merkür
-    Gündüz  6. 11:57–12:44  Ay
-    Gündüz  7. 12:44–13:31  Satürn
-    Gündüz  8. 13:31–14:17  Jüpiter ★★
-    Gündüz  9. 14:17–15:04  Mars
-    Gündüz 10. 15:04–15:51  Güneş
-    Gündüz 11. 15:51–16:38  Venüs ★
-    Gündüz 12. 16:38–17:24  Merkür
-    Gece    1. 17:24–18:38  Ay
-    Gece    2. 18:38–19:51  Satürn
-    Gece    3. 19:51–21:04  Jüpiter ★★
-    Gece    4. 21:04–22:18  Mars
-    Gece    5. 22:18–23:31  Güneş
-    Gece    6. 23:31–00:44  Venüs ★
-    Gece    7. 00:44–01:58  Merkür
-    Gece    8. 01:58–03:11  Ay
-    Gece    9. 03:11–04:24  Satürn
-    Gece   10. 04:24–05:38  Jüpiter ★★
-    Gece   11. 05:38–06:51  Mars
-    Gece   12. 06:51–08:04  Güneş
+    Gündüz  1. 08:05–08:52  Güneş
+    Gündüz  2. 08:52–09:39  Venüs ★
+    Gündüz  3. 09:39–10:25  Merkür
+    Gündüz  4. 10:25–11:12  Ay
+    Gündüz  5. 11:12–11:59  Satürn
+    Gündüz  6. 11:59–12:45  Jüpiter ★★
+    Gündüz  7. 12:45–13:32  Mars
+    Gündüz  8. 13:32–14:19  Güneş
+    Gündüz  9. 14:19–15:06  Venüs ★
+    Gündüz 10. 15:06–15:52  Merkür
+    Gündüz 11. 15:52–16:39  Ay
+    Gündüz 12. 16:39–17:26  Satürn
+    Gece    1. 17:26–18:39  Jüpiter ★★
+    Gece    2. 18:39–19:52  Mars
+    Gece    3. 19:52–21:06  Güneş
+    Gece    4. 21:06–22:19  Venüs ★
+    Gece    5. 22:19–23:32  Merkür
+    Gece    6. 23:32–00:46  Ay
+    Gece    7. 00:46–01:59  Satürn
+    Gece    8. 01:59–03:12  Jüpiter ★★
+    Gece    9. 03:12–04:26  Mars
+    Gece   10. 04:26–05:39  Güneş
+    Gece   11. 05:39–06:53  Venüs ★
+    Gece   12. 06:53–08:06  Merkür
   Not: Geleneksel bir hesaplamadır; çekiliş sonucunu etkilemez.
 
-KOLONLAR: 2026-12-17 çekiliş günü ilk Jüpiter saatinde (08:04–08:50) üretilecek.
+KOLONLAR: 2026-12-20 çekiliş günü ilk Jüpiter saatinde (11:59–12:45) üretilecek.
