@@ -2,6 +2,8 @@
 
 # Süper Loto
 
+[Android uygulamasını indir](https://raw.githubusercontent.com/murattksz-hue/Super-Loto/main/android/dist/SuperLoto.apk) · [Mobil kullanım](android/README.md)
+
 [Sanal analiz panosu](arastirma/README.md) · [Deney yöntemleri ve kurulum](ANALIZ.md)
 
 > **© 2026 [murattksz-hue](https://github.com/murattksz-hue) — Tüm hakları saklıdır.** Bu repoda lisans yoktur. Kod, veri ve analizler sahibinin yazılı izni olmadan kopyalanamaz, değiştirilip dağıtılamaz, ticari ya da başka bir projede kullanılamaz. Fork etmek (GitHub içinde görüntülemek) bu izni vermez. Ayrıntılar: [Telif hakkı ve kullanım](#telif-hakkı-ve-kullanım).
