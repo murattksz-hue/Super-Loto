@@ -206,7 +206,7 @@ class JupiterUretimTest(unittest.TestCase):
                 sl.oyun_jupiter(CEKILISLER, datetime.datetime.fromisoformat("2026-11-15T10:30"),
                                 bekle=600)                  # 72 dk var: beklemez
             self.assertEqual(uykular, [])
-            self.assertIn("üretilecek", sl.OYUN_PATH.read_text(encoding="utf-8"))
+            self.assertIn("Otomatik üretim kapalı", sl.OYUN_PATH.read_text(encoding="utf-8"))
             with redirect_stdout(io.StringIO()):
                 sl.oyun_jupiter(CEKILISLER, datetime.datetime.fromisoformat("2026-11-15T11:00"),
                                 bekle=7200)                 # 42 dk sonra Jüpiter: bekler
@@ -220,7 +220,7 @@ class JupiterUretimTest(unittest.TestCase):
     def test_akis(self):
         with redirect_stdout(io.StringIO()):
             sl.oyun_planla(CEKILISLER)
-        self.assertIn("üretilecek", sl.OYUN_PATH.read_text(encoding="utf-8"))
+        self.assertIn("Otomatik üretim kapalı", sl.OYUN_PATH.read_text(encoding="utf-8"))
         self.assertIn("bekleniyor", self.calistir("2026-11-15T09:00"))
         self.assertIn("üretildi", self.calistir("2026-11-15T11:50"))
         metin = sl.OYUN_PATH.read_text(encoding="utf-8")

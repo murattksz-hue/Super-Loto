@@ -34,4 +34,4 @@ Gezegen saatleri — 2026-12-20 Pazar, Ankara (gün yöneticisi: Güneş)
     Gece   12. 06:53–08:06  Merkür
   Not: Geleneksel bir hesaplamadır; çekiliş sonucunu etkilemez.
 
-KOLONLAR: 2026-12-20 çekiliş günü ilk Jüpiter saatinde (11:59–12:45) üretilecek.
+KOLONLAR: 2026-12-20 Otomatik üretim kapalı. Üretim GitHub Actions üzerinden elle başlatılabilir. İlk Jüpiter saati 11:59–12:45.

@@ -20,6 +20,7 @@ Not: Her çekiliş bağımsızdır; bu istatistikler geçmişi özetler, gelece�
 tahmin etmez.
 """
 
+import tempfile
 import argparse
 import contextlib
 import csv
@@ -496,15 +497,23 @@ def gecmis_oku(tarih: str) -> dict:
     (eski çekilişlerin kayıtları dikkate alınmaz)."""
     try:
         kayit = json.loads(GECMIS_PATH.read_text(encoding="utf-8")).get(tarih, {})
-    except (OSError, ValueError):
+    except FileNotFoundError:
         kayit = {}
+    except (OSError, ValueError) as hata:
+        raise SystemExit(f"Kolon geçmişi okunamadı, kayıt korunuyor: {hata}") from hata
     if isinstance(kayit, list):  # eski biçim: yalnızca kolon listesi
         kayit = {"kolonlar": kayit}
     return {"kolonlar": kayit.get("kolonlar", []), "sablonlar": kayit.get("sablonlar", [])}
 
 
 def gecmis_yaz(tarih: str, kayit: dict) -> None:
-    GECMIS_PATH.write_text(json.dumps({tarih: kayit}), encoding="utf-8")
+    with tempfile.NamedTemporaryFile(dir=GECMIS_PATH.parent, delete=False) as dosya:
+        gecici = Path(dosya.name)
+    try:
+        gecici.write_text(json.dumps({tarih: kayit}), encoding="utf-8")
+        gecici.replace(GECMIS_PATH)
+    finally:
+        gecici.unlink(missing_ok=True)
 
 
 def kolon_yazdir(kolonlar: list[list[int]], an: dict, baslik: str) -> None:
@@ -1183,16 +1192,16 @@ def jupiter_saatleri(gun: datetime.date) -> list[dict]:
 
 def oyun_planla(cekilisler: list[dict]) -> None:
     """Sonraki çekiliş günü için oyun dosyasını hazırlar: gezegen saatleri ve
-    kolonların ilk Jüpiter saatinde üretileceği notu."""
+    elle üretim bilgisi."""
     gun = sonraki_cekilis(cekilisler[-1]["tarih"])
     if kolonlar_uretildi_mi(gun):
         print(f"{gun}: kolonlar Jüpiter saatinde zaten üretilmiş, dosyaya dokunulmadı.")
         return
     j = jupiter_saatleri(gun)
-    plan = (f"KOLONLAR: {gun.isoformat()} çekiliş günü ilk Jüpiter saatinde "
-            f"({j[0]['bas']:%H:%M}–{j[0]['bit']:%H:%M}) üretilecek." if j else
-            f"KOLONLAR: {gun.isoformat()} günü satıştan önce Jüpiter saati yok; "
-            "kolonlar sabah üretilecek.")
+    saat = (f"İlk Jüpiter saati {j[0]['bas']:%H:%M}–{j[0]['bit']:%H:%M}." if j else
+            "Satıştan önce Jüpiter saati yok.")
+    plan = (f"KOLONLAR: {gun.isoformat()} Otomatik üretim kapalı. "
+            f"Üretim GitHub Actions üzerinden elle başlatılabilir. {saat}")
     OYUN_PATH.write_text(yakala(gezegen_yazdir, gun) + "\n" + plan + "\n", encoding="utf-8")
     print(plan)
 

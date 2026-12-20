@@ -86,13 +86,11 @@ Geleneksel (Kalde) sisteme göre Ankara için gezegen saatlerini hesaplar (39,93
 - Gün doğumu ve batımı birkaç dakika hassasiyetle hesaplanır.
 - `oyun_kolonlari.txt` dosyasının başında, o çekiliş gününün gezegen saatleri yer alır.
 
-### Kolonlar Jüpiter saatinde üretilir
+### Kolon üretimi elle başlatılır
 
-- Her çekilişten sonraki sabah (`superloto.yml`), sonraki çekiliş günü hazırlanır (`--oyun planla`). `oyun_kolonlari.txt` dosyasına o günün gezegen saatleri ve kolonların hangi Jüpiter saatinde üretileceği yazılır.
-- Çekiliş günü (`jupiter.yml`), 07:07–20:07 arasında saatte bir `--oyun jupiter --bekle 7200` çalışır. Script Ankara'da günün ilk Jüpiter saatinin içindeyse tüm kurallarla (`--hepsi`) 10 kolonu üretir ve dosyaya üretim saatiyle birlikte yazar. Jüpiter saati en geç 2 saat sonra başlayacaksa saat gelene kadar bekler ve kolonları Jüpiter saatinde üretir. GitHub zamanlanmış işleri geciktirebildiği (10 dakikalık iş bazen saatte bir çalışıyor) için bu bekleme, Jüpiter saatinin kaçırılmasını önler.
-- İlk Jüpiter saati kaçırılırsa (ör. GitHub'ın zamanlanmış işi gecikirse) satış kapanana kadar (21:00) günün diğer Jüpiter saatleri denenir. Jüpiter saati kalmadıysa Venüs saati (küçük talih) beklenir; ilkbahar ve yaz Perşembeleri gibi son Jüpiter saatinden sonra Venüs saati gelen günlerde işe yarar. O da kalmadıysa kolonlar satış kapanmadan hemen üretilir. Bu durumlar dosyada not edilir.
-- Bir gün için kolonlar bir kez üretilir; sonraki çalıştırmalar dosyaya dokunmaz.
-- GitHub zamanlanmış işleri birkaç dakika, yoğun zamanlarda daha uzun gecikebilir.
+Otomatik kupon üretimi 18 Kasım 2026’da durduruldu. Sonuç kaydı ve değerlendirme devam eder. `--oyun planla` yalnızca saatleri ve üretim durumunu yazar.
+
+Çekiliş günü GitHub Actions → Jüpiter saatinde kolon üret → Run workflow ile üretimi başlatabilirsiniz. İş, uygun saat için en fazla iki saat bekler. Saat daha uzaktaysa daha sonra yeniden başlatmak gerekir. Aynı gün üretilmiş kolonlar korunur.
 
 Bu geleneksel bir hesaplamadır; çekiliş sonucunu etkilemez.
 
@@ -121,7 +119,7 @@ Farklı düzen kuralı burada da geçerlidir: aynı çekiliş için verilen her 
 
 **Her çekilişle kendini günceller**
 
-Şablon havuzu (son 1 yıl), sonraki çekilişin günü ve ayı ile son çekiliş her çalıştırmada güncel veriden hesaplanır. Otomatik oyun kolonları tüm kurallar moduyla, çekiliş günü ilk Jüpiter saatinde üretilir.
+Şablon havuzu (son 1 yıl), sonraki çekilişin günü ve ayı ile son çekiliş her çalıştırmada güncel veriden hesaplanır. Elle başlatılan iş tüm kurallar modunu kullanır.
 
 Geriye dönük testte taklitçi kolonlar rastgele kolonlarla şans payı içinde aynı sonucu verdi; taklit, kazanma ihtimalini değiştirmez.
 
@@ -153,7 +151,7 @@ Her çekiliş bağımsızdır. Değerlendirme geçmişi özetler, sonraki çekil
 - `superloto.py`: script
 - `superloto.csv`: 2 Ağustos 2020'den bu yana bütün Süper Loto çekilişleri (çekiliş no, tarih, 6 numara)
 - `superloto_rapor.txt`: en son analiz raporu ve yıllık özet
-- `oyun_kolonlari.txt`: sonraki çekiliş gününün Ankara gezegen saatleri ve çekiliş günü ilk Jüpiter saatinde tüm kurallarla (`--hepsi`) üretilen 10 kolon
+- `oyun_kolonlari.txt` sonraki çekilişin Ankara gezegen saatlerini ve elle üretim tamamlandıysa 10 kolonu içerir.
 - `son_degerlendirme.md`: son çekilişin değerlendirmesi ve karne özeti
 - `degerlendirme_karnesi.csv`: her çekilişin değerlendirme satırı (biriken karne)
 - `kural_karnesi.csv`: her kuralın gerçek çekilişlerde ve rastgele numaralarda uyma oranı (`--kural-karnesi` ile de üretilir)
