@@ -34,7 +34,7 @@ Vekiller hızlı yaklaşımlardır. Son dört satır model ortalamasının ayrı
 - Bir milyon rastgele çekilişte 3+ oranı %10.316.
 - Brier hatası (düşük daha iyi, sabit %10 için 0.090000) Lojistik 0.090006, Bayes 0.090039, Orman 0.090093, XGBoost 0.090207.
 - #986 sonrası 13 çekilişte 14292 eski kolonun 4+ eşleşme sayısı 94.
-- Ankara için 21:30 TR varsayıldı. Gerçek saat kaynakta yok. Astroloji deneysel, tahmin üstünlüğü gösterilmedi.
+- Türkiye saatiyle oyun 21:00 itibarıyla kapanır. Analizde kullanılan çekiliş saati 21:30. Astroloji deneysel, tahmin üstünlüğü gösterilmedi.
 - Her yöntem 10 sanal kolon kullanır. Birim, bir kolonun maliyetidir. Gerçek harcama yok.
 
 [Yöntem ve sınırlamalar](../ANALIZ.md) · [İleri kayıtlar](ileri.csv) · [Geçmiş](gecmis.csv) · [Frekans](frekans.csv) · [Gökyüzü](gok.csv) · [Gruplar](astroloji.csv) · [Kapsama](kapsama.csv) · [Eski arşiv](arsiv.csv) · [Monte Carlo](monte.csv) · [Filtreler](filtre.csv) · [Eşleşmiş test](fark.csv)

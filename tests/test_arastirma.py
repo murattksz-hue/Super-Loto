@@ -37,7 +37,9 @@ class Deney(unittest.TestCase):
             yol.mkdir()
             ar.kaydet(yol, 1, gun, ks, dt.datetime(2026,12,20,21))
             self.assertFalse(list(yol.iterdir()))
-            ar.kaydet(yol, 1, gun, ks, dt.datetime(2026,12,20,18))
+            ar.kaydet(yol, 1, gun, ks, dt.datetime(2026,12,20,21,15))
+            self.assertFalse(list(yol.iterdir()))
+            ar.kaydet(yol, 1, gun, ks, dt.datetime(2026,12,20,20,59,59))
             ar.kaydet(yol, 1, gun, {}, dt.datetime(2026,12,20,19))
             a = [{"tarih": str(gun), "toplar": list(range(1,7))}]
             self.assertEqual(ar.ileri(yol, a)["Rastgele"][0][6], 1)

@@ -17,7 +17,7 @@ python3 -m venv .venv
 
 - `--kaydet` bir sonraki çekiliş için Türkiye saatiyle çekiliş günü 21.00 öncesinde bir kez sanal kayıt oluşturur. GitHub güncelleme işi sonuçları kaydettikten sonra bu seçeneği çalıştırır. Mevcut JSON kayıtları yenilenmez. Kaçırılan çekilişler için geriye dönük kayıt oluşturulmaz.
 - `--tam` geçmişte iki hızlı vekilin yerine özgün `taklit_uret` aramasını her adımda çalıştırır. Saatler sürebilir. Arama çözüm bulamazsa işlem hata verir. Otomatik panoda hızlı sürüm kullanılır. İleri kayıtlar her zaman özgün aramayı kullanır.
-- `--saat 21:30` Türkiye saatiyle varsayılan çekiliş anını belirler. CSV yalnızca tarih içerir. Gökyüzü hesabında bu varsayım kullanılır. JSON içindeki oluşturma zamanı ayrıdır.
+- `--saat 21:30` Türkiye saatiyle çekiliş anını belirler. Gökyüzü hesabı 21.30 için yapılır. Bu seçenek 21.00 kapanışını değiştirmez. JSON içindeki oluşturma zamanı ayrıdır.
 - `--fiyat` ile sabit bir TL kolon fiyatı verilirse maliyet o fiyata göre hesaplanır. Tarihsel fiyatlar ve ikramiyeler bilinmediği için getiri hesabı yapılmaz.
 
 ## Yöntem

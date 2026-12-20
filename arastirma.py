@@ -220,7 +220,7 @@ def arsiv(a, yol):
 
 def kaydet(yol, no, tarih, kupon, an):
     dosya = yol / f"{no}.json"
-    if dosya.exists() or an.date() > tarih or (an.date() == tarih and an.hour >= 21):
+    if dosya.exists() or an.date() > tarih or (an.date() == tarih and an.time() >= sl.SATIS_KAPANIS):
         return
     for ks in kupon.values():
         isabet(ks, [])
@@ -237,7 +237,7 @@ def ileri(yol, a):
         i = r["no"] - 1
         an = dt.datetime.fromisoformat(r["olusturma"])
         if i < 0 or str(i+1) != f.stem or an >= dt.datetime.combine(
-                dt.date.fromisoformat(r["tarih"]), dt.time(21), tzinfo=an.tzinfo):
+                dt.date.fromisoformat(r["tarih"]), sl.SATIS_KAPANIS, tzinfo=an.tzinfo):
             raise ValueError(f"Geçersiz sanal kayıt {f}")
         if i >= len(a) or r["tarih"] != a[i]["tarih"]:
             continue
@@ -325,7 +325,7 @@ def calistir(a, yol, saat, fiyat, kesin, canli):
              "- Brier hatası (düşük daha iyi, sabit %10 için 0.090000) " +
              ", ".join(f"{ad} {v:.6f}" for ad,v in zip(MODELLER,brier)) + ".",
              "- " + arsiv(a, yol),
-             f"- Ankara için {saat:%H:%M} TR varsayıldı. Gerçek saat kaynakta yok. Astroloji deneysel, tahmin üstünlüğü gösterilmedi.",
+             f"- Türkiye saatiyle oyun {sl.SATIS_KAPANIS:%H:%M} itibarıyla kapanır. Analizde kullanılan çekiliş saati {saat:%H:%M}. Astroloji deneysel, tahmin üstünlüğü gösterilmedi.",
              "- Her yöntem 10 sanal kolon kullanır. Birim, bir kolonun maliyetidir. Gerçek harcama yok.",
              "", "[Yöntem ve sınırlamalar](../ANALIZ.md) · [İleri kayıtlar](ileri.csv) · [Geçmiş](gecmis.csv) · [Frekans](frekans.csv) · [Gökyüzü](gok.csv) · [Gruplar](astroloji.csv) · [Kapsama](kapsama.csv) · [Eski arşiv](arsiv.csv) · [Monte Carlo](monte.csv) · [Filtreler](filtre.csv) · [Eşleşmiş test](fark.csv)"]
     (yol/"README.md").write_text("\n".join(rapor)+"\n")
