@@ -1,12 +1,25 @@
 # Süper Loto · Sanal analiz
 
-Son veri **#999 · 2026-12-17**
+Son veri **#1000 · 2026-12-20**
 
 ## Çekilişten önce kaydedilen denemeler
 
-[#1000 için sanal kayıt](sanal/1000.json)
+[#1001 için sanal kayıt](sanal/1001.json)
 
-Henüz sonuçlanmış kayıt yok.
+| Yöntem | Çekiliş | 2 | 3 | 4 | 5 | 6 | 3+ çekiliş | %95 aralık | Rastgeleye fark (puan) | Maliyet |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Rastgele | 1 | 1 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| Tüm kurallar | 1 | 1 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| Taklitçi | 1 | 2 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| Döngü | 1 | 1 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| Frekans | 1 | 1 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| Astroloji | 1 | 2 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| Model ortalaması | 1 | 1 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| Kapsama | 1 | 0 | 1 | 0 | 0 | 0 | 1 (%100.00) | 20.65–100.00 | +100.00 | 10 birim |
+| Lojistik | 1 | 2 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| Bayes | 1 | 2 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| Orman | 1 | 1 | 0 | 0 | 0 | 0 | 0 (%0.00) | 0.00–79.35 | +0.00 | 10 birim |
+| XGBoost | 1 | 0 | 1 | 0 | 0 | 0 | 1 (%100.00) | 20.65–100.00 | +100.00 | 10 birim |
 
 ## Geçmiş simülasyonu
 
@@ -16,24 +29,24 @@ Vekiller hızlı yaklaşımlardır. Son dört satır model ortalamasının ayrı
 
 | Yöntem | Çekiliş | 2 | 3 | 4 | 5 | 6 | 3+ çekiliş | %95 aralık | Rastgeleye fark (puan) | Maliyet |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Rastgele | 799 | 761 | 87 | 5 | 0 | 0 | 92 (%11.51) | 9.48–13.91 | +0.00 | 7990 birim |
-| Tüm kurallar (vekil) | 799 | 770 | 69 | 2 | 0 | 0 | 71 (%8.89) | 7.10–11.06 | -2.63 | 7990 birim |
-| Taklitçi (vekil) | 799 | 755 | 76 | 2 | 0 | 0 | 78 (%9.76) | 7.89–12.02 | -1.75 | 7990 birim |
-| Döngü | 799 | 766 | 72 | 4 | 0 | 0 | 76 (%9.51) | 7.67–11.74 | -2.00 | 7990 birim |
-| Frekans | 799 | 795 | 80 | 2 | 0 | 0 | 82 (%10.26) | 8.35–12.56 | -1.25 | 7990 birim |
-| Astroloji | 799 | 738 | 79 | 6 | 0 | 0 | 85 (%10.64) | 8.69–12.97 | -0.88 | 7990 birim |
-| Model ortalaması | 799 | 775 | 73 | 3 | 0 | 0 | 75 (%9.39) | 7.55–11.61 | -2.13 | 7990 birim |
-| Kapsama | 799 | 773 | 78 | 3 | 0 | 0 | 81 (%10.14) | 8.23–12.42 | -1.38 | 7990 birim |
-| Lojistik | 799 | 774 | 81 | 1 | 0 | 0 | 82 (%10.26) | 8.35–12.56 | -1.25 | 7990 birim |
-| Bayes | 799 | 738 | 85 | 5 | 0 | 0 | 90 (%11.26) | 9.25–13.64 | -0.25 | 7990 birim |
-| Orman | 799 | 765 | 88 | 4 | 0 | 0 | 92 (%11.51) | 9.48–13.91 | +0.00 | 7990 birim |
-| XGBoost | 799 | 721 | 93 | 2 | 0 | 0 | 95 (%11.89) | 9.83–14.32 | +0.38 | 7990 birim |
+| Rastgele | 800 | 762 | 87 | 5 | 0 | 0 | 92 (%11.50) | 9.47–13.90 | +0.00 | 8000 birim |
+| Tüm kurallar (vekil) | 800 | 770 | 69 | 2 | 0 | 0 | 71 (%8.88) | 7.10–11.05 | -2.63 | 8000 birim |
+| Taklitçi (vekil) | 800 | 756 | 76 | 2 | 0 | 0 | 78 (%9.75) | 7.88–12.00 | -1.75 | 8000 birim |
+| Döngü | 800 | 767 | 72 | 4 | 0 | 0 | 76 (%9.50) | 7.66–11.73 | -2.00 | 8000 birim |
+| Frekans | 800 | 796 | 80 | 2 | 0 | 0 | 82 (%10.25) | 8.33–12.55 | -1.25 | 8000 birim |
+| Astroloji | 800 | 740 | 79 | 6 | 0 | 0 | 85 (%10.62) | 8.67–12.95 | -0.88 | 8000 birim |
+| Model ortalaması | 800 | 776 | 73 | 3 | 0 | 0 | 75 (%9.38) | 7.54–11.59 | -2.13 | 8000 birim |
+| Kapsama | 800 | 773 | 79 | 3 | 0 | 0 | 82 (%10.25) | 8.33–12.55 | -1.25 | 8000 birim |
+| Lojistik | 800 | 776 | 81 | 1 | 0 | 0 | 82 (%10.25) | 8.33–12.55 | -1.25 | 8000 birim |
+| Bayes | 800 | 740 | 85 | 5 | 0 | 0 | 90 (%11.25) | 9.24–13.63 | -0.25 | 8000 birim |
+| Orman | 800 | 766 | 88 | 4 | 0 | 0 | 92 (%11.50) | 9.47–13.90 | +0.00 | 8000 birim |
+| XGBoost | 800 | 721 | 94 | 2 | 0 | 0 | 96 (%12.00) | 9.93–14.44 | +0.50 | 8000 birim |
 
 ## Kontroller
 
 - Bir milyon rastgele çekilişte 3+ oranı %10.316.
-- Brier hatası (düşük daha iyi, sabit %10 için 0.090000) Lojistik 0.090006, Bayes 0.090039, Orman 0.090093, XGBoost 0.090207.
-- #986 sonrası 13 çekilişte 14292 eski kolonun 4+ eşleşme sayısı 94.
+- Brier hatası (düşük daha iyi, sabit %10 için 0.090000) Lojistik 0.090006, Bayes 0.090039, Orman 0.090093, XGBoost 0.090206.
+- #986 sonrası 14 çekilişte 14292 eski kolonun 4+ eşleşme sayısı 98.
 - Türkiye saatiyle oyun 21:00 itibarıyla kapanır. Analizde kullanılan çekiliş saati 21:30. Astroloji deneysel, tahmin üstünlüğü gösterilmedi.
 - Her yöntem 10 sanal kolon kullanır. Birim, bir kolonun maliyetidir. Gerçek harcama yok.
 
