@@ -1,12 +1,12 @@
 yontem,yalniz_yontem,yalniz_rastgele,p,bonferroni_p
-Tüm kurallar (vekil),62,83,0.096394,1.0
-Taklitçi (vekil),73,87,0.30406,1.0
-Döngü,37,53,0.113344,1.0
+Tüm kurallar (vekil),62,84,0.081862,0.900479
+Taklitçi (vekil),73,88,0.269821,1.0
+Döngü,37,54,0.092947,1.0
 Frekans,73,83,0.471286,1.0
-Astroloji,73,80,0.627771,1.0
-Model ortalaması,62,79,0.17763,1.0
-Lojistik,74,84,0.474106,1.0
+Astroloji,73,81,0.572846,1.0
+Model ortalaması,62,80,0.153444,1.0
+Lojistik,74,85,0.42784,1.0
 Bayes,79,81,0.93702,1.0
-Orman,82,82,1.0,1.0
+Orman,82,83,1.0,1.0
 XGBoost,84,80,0.814871,1.0
-Kapsama,69,79,0.459541,1.0
+Kapsama,69,80,0.412743,1.0
