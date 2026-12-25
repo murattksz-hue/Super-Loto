@@ -1,11 +1,11 @@
 kural,sinir,gercek,rastgele,fark,cekilis
-Tek sayı adedi,1–5,97.0,97.6,yok,1000
-1–30 arasından adet,1–5,97.4,97.6,yok,1000
-Aynı onluk,en fazla 3,95.6,96.7,yok,1000
-Aynı son hane,en fazla 2,89.5,89.8,yok,1000
-Toplam,130–235,80.0,80.0,yok,1000
-Ardışık ikili,en fazla 2,99.1,99.4,yok,1000
-Son çekilişten tekrar,en fazla 2,98.7,98.9,yok,1000
-Kemik yapının tamamı,hepsi birlikte,66.8,67.9,yok,1000
-Güç dengesi 2/2/2,2 güçlü / 2 orta / 2 zayıf,14.3,14.7,yok,300
-Uzun süredir çıkmayanlardan en fazla 1,en uzun çıkmayan 10'dan en fazla 1,73.3,72.0,yok,300
+Tek sayı adedi,1–5,96.9,97.6,yok,1001
+1–30 arasından adet,1–5,97.4,97.6,yok,1001
+Aynı onluk,en fazla 3,95.6,96.7,yok,1001
+Aynı son hane,en fazla 2,89.4,89.9,yok,1001
+Toplam,130–235,80.0,79.9,yok,1001
+Ardışık ikili,en fazla 2,99.1,99.4,yok,1001
+Son çekilişten tekrar,en fazla 2,98.7,98.9,yok,1001
+Kemik yapının tamamı,hepsi birlikte,66.7,67.9,yok,1001
+Güç dengesi 2/2/2,2 güçlü / 2 orta / 2 zayıf,14.0,14.0,yok,300
+Uzun süredir çıkmayanlardan en fazla 1,en uzun çıkmayan 10'dan en fazla 1,73.3,75.3,yok,300
