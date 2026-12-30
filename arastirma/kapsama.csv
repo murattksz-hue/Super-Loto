@@ -9635,3 +9635,15 @@ no,yontem,eski_ikili,eski_uclu,eski_kolon
 1003,Orman,150,189,0
 1003,XGBoost,150,191,0
 1003,Kapsama,150,197,0
+1004,Rastgele,150,196,0
+1004,Tüm kurallar (vekil),150,200,0
+1004,Taklitçi (vekil),150,198,0
+1004,Döngü,150,195,0
+1004,Frekans,150,193,0
+1004,Astroloji,150,193,0
+1004,Model ortalaması,150,196,1
+1004,Lojistik,150,195,2
+1004,Bayes,150,193,0
+1004,Orman,150,196,0
+1004,XGBoost,150,192,0
+1004,Kapsama,150,197,0
