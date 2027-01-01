@@ -1,7 +1,7 @@
-Süper Loto analizi: 1004 çekiliş (2020-08-02 – 2026-12-29)
-Son çekiliş #1004 (2026-12-29): 4 - 27 - 30 - 36 - 46 - 58
+Süper Loto analizi: 1005 çekiliş (2020-08-02 – 2026-12-31)
+Son çekiliş #1005 (2026-12-31): 13 - 19 - 22 - 31 - 39 - 47
 
-Ortalama (beklenen) çıkış sayısı: 100.4
+Ortalama (beklenen) çıkış sayısı: 100.5
 
 En çok çıkan 10 numara:
    7: 123 kez
@@ -16,7 +16,7 @@ En çok çıkan 10 numara:
   35: 109 kez
 
 En az çıkan 10 numara:
-  13: 78 kez
+  13: 79 kez
   12: 84 kez
   34: 85 kez
   54: 86 kez
@@ -28,16 +28,16 @@ En az çıkan 10 numara:
   51: 91 kez
 
 En uzun süredir çıkmayan 10 numara:
-  15: 38 çekiliştir çıkmıyor
-  23: 31 çekiliştir çıkmıyor
-  49: 29 çekiliştir çıkmıyor
-   8: 25 çekiliştir çıkmıyor
-  60: 24 çekiliştir çıkmıyor
-   5: 23 çekiliştir çıkmıyor
-  16: 20 çekiliştir çıkmıyor
-  54: 19 çekiliştir çıkmıyor
-  47: 16 çekiliştir çıkmıyor
-  19: 15 çekiliştir çıkmıyor
+  15: 39 çekiliştir çıkmıyor
+  23: 32 çekiliştir çıkmıyor
+  49: 30 çekiliştir çıkmıyor
+   8: 26 çekiliştir çıkmıyor
+  60: 25 çekiliştir çıkmıyor
+   5: 24 çekiliştir çıkmıyor
+  16: 21 çekiliştir çıkmıyor
+  54: 20 çekiliştir çıkmıyor
+  28: 15 çekiliştir çıkmıyor
+  38: 14 çekiliştir çıkmıyor
 
 Birlikte en çok çıkan 10 ikili:
    6-43: 20 kez
@@ -83,62 +83,62 @@ Tek/çift dağılımı (tek sayı adedi):
   0 tek / 6 çift:   16 (%1.6)
   1 tek / 5 çift:   85 (%8.5)
   2 tek / 4 çift:  248 (%24.7)
-  3 tek / 3 çift:  305 (%30.4)
+  3 tek / 3 çift:  305 (%30.3)
   4 tek / 2 çift:  245 (%24.4)
-  5 tek / 1 çift:   90 (%9.0)
+  5 tek / 1 çift:   91 (%9.1)
   6 tek / 0 çift:   15 (%1.5)
 
 Ardışık ikili sayısı:
-  0:  589 (%58.7)
-  1:  334 (%33.3)
+  0:  590 (%58.7)
+  1:  334 (%33.2)
   2:   72 (%7.2)
   3:    9 (%0.9)
 
 Onlu gruplara göre çıkış adedi:
    1-10:  1068 (%17.7)
-  11-20:   962 (%16.0)
-  21-30:   967 (%16.1)
-  31-40:  1009 (%16.7)
-  41-50:  1018 (%16.9)
+  11-20:   964 (%16.0)
+  21-30:   968 (%16.1)
+  31-40:  1011 (%16.8)
+  41-50:  1019 (%16.9)
   51-60:  1000 (%16.6)
 
 Son haneye göre çıkış adedi:
   ...0:   611
-  ...1:   597
-  ...2:   584
-  ...3:   572
+  ...1:   598
+  ...2:   585
+  ...3:   573
   ...4:   568
   ...5:   604
   ...6:   636
-  ...7:   632
+  ...7:   633
   ...8:   609
-  ...9:   611
+  ...9:   613
 
 Bir önceki çekilişten tekrar eden numara sayısı:
-  0:  506 (%50.4)
+  0:  507 (%50.5)
   1:  374 (%37.3)
   2:  110 (%11.0)
   3:   13 (%1.3)
 
 Takip listesi: son çekilişteki numaralar çıktıktan sonraki çekilişte en çok / en az gelenler:
-   4 (97 kez, beklenen ~9.7): en çok 2 (17), 43 (17), 15 (15), 42 (14), 3 (13) | en az 59 (5), 18 (4), 54 (4)
-  27 (98 kez, beklenen ~9.8): en çok 60 (16), 27 (15), 31 (14), 37 (14), 39 (14) | en az 34 (5), 1 (4), 50 (4)
-  30 (99 kez, beklenen ~9.9): en çok 56 (17), 58 (16), 2 (15), 31 (15), 45 (15) | en az 18 (5), 30 (5), 38 (4)
-  36 (93 kez, beklenen ~9.3): en çok 20 (18), 44 (16), 55 (16), 15 (14), 22 (14) | en az 32 (5), 12 (4), 51 (3)
-  46 (106 kez, beklenen ~10.6): en çok 9 (17), 11 (16), 31 (16), 28 (15), 7 (14) | en az 22 (5), 34 (5), 49 (5)
-  58 (115 kez, beklenen ~11.5): en çok 55 (21), 40 (19), 43 (19), 14 (17), 5 (16) | en az 24 (6), 38 (6), 54 (6)
+  13 (78 kez, beklenen ~7.8): en çok 57 (15), 2 (14), 58 (14), 6 (13), 20 (12) | en az 41 (3), 42 (3), 50 (2)
+  19 (106 kez, beklenen ~10.6): en çok 44 (20), 35 (18), 10 (17), 26 (17), 3 (16) | en az 53 (6), 54 (5), 16 (4)
+  22 (94 kez, beklenen ~9.4): en çok 48 (19), 56 (16), 7 (14), 42 (14), 54 (14) | en az 23 (5), 26 (5), 33 (4)
+  31 (107 kez, beklenen ~10.7): en çok 6 (18), 36 (18), 56 (18), 45 (16), 19 (15) | en az 17 (5), 21 (5), 29 (5)
+  39 (104 kez, beklenen ~10.4): en çok 26 (17), 19 (16), 1 (15), 11 (15), 32 (15) | en az 33 (5), 3 (4), 50 (4)
+  47 (98 kez, beklenen ~9.8): en çok 46 (16), 58 (16), 9 (15), 60 (15), 8 (14) | en az 52 (5), 27 (4), 53 (4)
 
 Haftanın gününe göre en çok / en az çıkanlar:
   Salı (335 çekiliş, beklenen ~33.5): en çok 2 (41), 9 (41), 57 (41), 16 (40), 31 (40) | en az 41 (24), 53 (24), 26 (23)
-  Perşembe (334 çekiliş, beklenen ~33.4): en çok 58 (46), 3 (43), 7 (43), 25 (42), 20 (41) | en az 18 (22), 34 (22), 12 (20)
+  Perşembe (335 çekiliş, beklenen ~33.5): en çok 58 (46), 3 (43), 7 (43), 25 (42), 20 (41) | en az 18 (22), 34 (22), 12 (20)
   Cumartesi: 1 çekiliş (analiz için az, atlandı)
   Pazar (334 çekiliş, beklenen ~33.4): en çok 44 (53), 9 (45), 38 (45), 6 (44), 37 (43) | en az 34 (25), 13 (24), 45 (22)
-  Ki-kare (sd=118): 109.8  (~%95 eşiği 144.4; altındaysa numaralar günden bağımsız)
+  Ki-kare (sd=118): 109.2  (~%95 eşiği 144.4; altındaysa numaralar günden bağımsız)
 
 Numara toplamları: en düşük 52, en yüksek 310, ortalama 182.7, ortanca 184
-  Çekilişlerin %50'si 156–210 aralığında
+  Çekilişlerin %50'si 156–209 aralığında
 
-Ki-kare istatistiği (sd=59): 51.1  (~%95 eşiği 77.9; altındaysa dağılım rastgelelikle uyumlu)
+Ki-kare istatistiği (sd=59): 50.8  (~%95 eşiği 77.9; altındaysa dağılım rastgelelikle uyumlu)
 
 Süper Loto yıllara göre özet
 Yıl    Çekiliş  En çok çıkanlar           En az çıkanlar            Ort. toplam
@@ -148,4 +148,4 @@ Yıl    Çekiliş  En çok çıkanlar           En az çıkanlar            Ort.
 2023       157  6 (27 kez)                14,23,36 (9 kez)                181.2
 2024       157  6 (27 kez)                23 (8 kez)                      184.1
 2025       156  2 (28 kez)                16,49 (9 kez)                   177.7
-2026       156  30 (24 kez)               5 (6 kez)                       184.7
+2026       157  30 (24 kez)               5 (6 kez)                       184.6
